@@ -2,8 +2,8 @@
 title: "IDC Staff Instructor"
 certificate: "PADI IDC Staff Instructor"
 issuer: "PADI"
-link: "https://padi.com"
-issuer_link: "#"
+link: "/diving"
+issuer_link: "https://padi.com"
 start_year: "2021"
 end_year: "Present"
 order: 1

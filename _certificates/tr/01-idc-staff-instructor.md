@@ -3,7 +3,7 @@ title: "IDC Staff Instructor"
 certificate: "PADI IDC Staff Instructor"
 issuer: "PADI"
 link: "/dalis"
-issuer_link: "#"
+issuer_link: "https://padi.com"
 start_year: "2021"
 end_year: "Devam"
 order: 1
