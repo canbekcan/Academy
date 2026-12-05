@@ -11,17 +11,17 @@ avatar: "/assets/images/Can-Bekcan.jpg"
 favicon: "/assets/images/favicon.ico"
 
 socials:
-  orcid: "" # Set e.g. "0000-0002-1825-0097" to scrape ORCID publications; leave "" to clear
-  google_scholar: "https://scholar.google.com"
-  github: "https://github.com/BanaBirSebepVer/Academy"
+  orcid: "0000-0003-4786-8870"
+  google_scholar: "https://scholar.google.com/citations?user=zyPFJ1EAAAAJ"
+  github: "https://github.com/canbekcan/"
   linkedin: "https://linkedin.com"
-  x: ""
+  x: "https://linkedin.com/in/canbekcan"
   email: "can.bekcan@emu.edu.tr"
   website: "https://canbekcan.com"
 
 profiles:
   tr:
-    prefix: "Dr"
+    prefix: ""
     title: "Öğretim Görevlisi"
     institution: "Doğu Akdeniz Üniversitesi"
     faculty: "İletişim Fakültesi"
@@ -35,7 +35,7 @@ profiles:
       - name: "Fransızca (Başlangıç Düzeyi)"
 
   en:
-    prefix: "PhD"
+    prefix: ""
     title: "Senior Lecturer"
     institution: "Eastern Mediterranean University"
     faculty: "Faculty of Communication and Media Studies"
