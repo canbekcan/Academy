@@ -6,8 +6,8 @@
 # are inherited automatically from `academy-theme` (`BanaBirSebepVer/academy-core`).
 # ==============================================================================
 
-url: "https://banabirsebepver.github.io"
-baseurl: "/Academy"
+url: "https://github.canbekcan.com"
+baseurl: ""
 theme: academy-theme
 
 default_lang: "tr"
