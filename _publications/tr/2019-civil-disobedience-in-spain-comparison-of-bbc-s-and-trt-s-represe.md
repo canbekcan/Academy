@@ -58,7 +58,7 @@ pdf: ""
 keywords: ["Katalan Bağımsızlık Hareketi", "Sivil İtaatsizlik", "Medya Temsili", "Karşılaştırmalı Çerçeveleme Analizi", "Uluslararası Haber Sunumu"]
 
 # Visual & Sorting
-image: "/assest/images/publications/crcp-2019.webp"
+image: "/assets/images/publications/crcp-2019.webp"
 image_srcset: ""
 image_width: ""
 image_height: ""
