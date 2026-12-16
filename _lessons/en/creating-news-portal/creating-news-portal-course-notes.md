@@ -1,10 +1,10 @@
 ---
 ref: haber-portali-yaratma-ders-notlari
-lang: tr
+lang: en
 layout: page
-title: "Haber Portalı Yaratma - Ders Notları"
-permalink: /dersler/haber-portali-yaratma-ders-notlari/
-active_nav: haber-portali-yaratma-ders-notlari
+title: "Creationg News Portal - Course Notes"
+permalink: /lessons/creating-news-portal-course-notes/
+active_nav: creating-news-portal-course-notes
 discord: "http://discord.gg/ar8aq7u6zN"
 teams: ""
 whatsapp: ""
