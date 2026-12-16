@@ -15,7 +15,14 @@ entryType: "incollection"
 author: "Can Bekcan"
 authors:
   - "Can Bekcan"
-editors: ""
+editors: 
+  - "Metin Ersoy"
+  - "Nilüfer Türksoy"
+  - "Bahire Efe Özad"
+  - "Ülfet Kutoğlu Kuruç"
+  - "Aysu Arsoy"
+  - "Engin Aluç"
+  - "Can Bekcan"
 
 # Source Details (Journal, Book, Conference, Thesis)
 journal: ""
@@ -23,9 +30,9 @@ volume: ""
 issue: ""
 article_number: ""
 issn: ""
-book_title: ""
+book_title: "Thnin Talk Cultivate Peace"
 edition: ""
-isbn: ""
+isbn: "978 605 9595 29 2"
 conference_name: ""
 conference_location: ""
 conference_date: ""
@@ -38,9 +45,9 @@ advisor: ""
 # Publication & Pagination
 year: 2019
 date: "2019-01-01"
-publisher: ""
-publisher_place: ""
-pages: ""
+publisher: "EMU Press"
+publisher_place: "Famagusta, TRNC"
+pages: "13-19"
 
 # Identifiers & Online Access
 doi: ""
@@ -48,10 +55,10 @@ link: "https://www.researchgate.net/publication/339299247_Civil_Disobedience_in_
 pdf: ""
 
 # Keywords
-keywords: []
+keywords: ["Katalan Bağımsızlık Hareketi", "Sivil İtaatsizlik", "Medya Temsili", "Karşılaştırmalı Çerçeveleme Analizi", "Uluslararası Haber Sunumu"]
 
 # Visual & Sorting
-image: ""
+image: "/assest/images/publications/crcp-2019.webp"
 image_srcset: ""
 image_width: ""
 image_height: ""
@@ -59,6 +66,7 @@ order: ""
 ---
 
 ### Özet
-
+Bazı ülkelerde sivil itaatsizliği tetikleyen Arap Baharı ve buna benzer diğer toplumsal hareketler. Bunlardan biri, uzun yıllardır süren Katalonya ile İspanya arasındaki sorunlardır. Katalonya’daki iki demokratik parti (Katalonya Demokratik Birliği, Katalonya Avrupa Demokratik Partisi ve Katalonya Demokratik Birleşimi), bölgeyi İspanya’dan ayırmak amacıyla özerklik konusunda bazı saha çalışmaları yürüttü ve ardından Katalanlar arasında düzenlenen referandumla bu ayrılma başarıya ulaştı. Bu süreçte, bazı Katalan siyasetçiler Katalonya’nın bölünmesini kışkırtmak suçlamasıyla gözaltına alındı ve bazı siviller İspanya merkezi hükümetine bağlı polis güçlerinin şiddetine maruz kaldı. Bu çalışmada, 1 Eylül 2017 ile 31 Aralık 2017 tarihleri arasında YouTube’daki BBC News ve TRT World kanallarında İngilizce olarak paylaşılan ve Katalan meseleleriyle ilgili çevrimiçi videolar karşılaştırılmış ve referandumun meşruiyetine ilişkin algı farklılıklarını ortaya koymak amacıyla 100’den fazla video üzerinde çerçeve analizi yapılmıştır. BBC, dünya çapında en tarafsız İngilizce yabancı medya kuruluşu olarak bilinmekte olup, İspanyol yönetimine karşı sivil itaatsizliği destekleyen videoları TRT World’den daha fazla paylaşmıştır. Bu çalışma, yabancı medyanın diğer ülkelerdeki ulusal meseleleri nasıl yansıttığını ortaya koymaya yardımcı olabilir.
 
 #### Anahtar Kelimeler
+Katalan Bağımsızlık Hareketi, Sivil İtaatsizlik, Medya Temsili, Karşılaştırmalı Çerçeveleme Analizi, Uluslararası Haber Sunumu
