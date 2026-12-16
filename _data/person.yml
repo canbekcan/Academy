@@ -10,6 +10,9 @@ country: "Türkiye"
 avatar: "/assets/images/Can-Bekcan.jpg"
 favicon: "/assets/images/favicon.ico"
 
+# Google Analytics (Optional - Example: "G-XXXXXXXXXX")
+google_analytics: "G-GQEZ9W53BE"
+
 socials:
   orcid: "0000-0003-4786-8870"
   google_scholar: "https://scholar.google.com/citations?user=zyPFJ1EAAAAJ"
