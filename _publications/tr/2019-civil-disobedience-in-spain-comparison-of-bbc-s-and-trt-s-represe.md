@@ -15,14 +15,7 @@ entryType: "incollection"
 author: "Can Bekcan"
 authors:
   - "Can Bekcan"
-editors: 
-  - "Metin Ersoy"
-  - "Nilüfer Türksoy"
-  - "Bahire Efe Özad"
-  - "Ülfet Kutoğlu Kuruç"
-  - "Aysu Arsoy"
-  - "Engin Aluç"
-  - "Can Bekcan"
+editors: ["Metin Ersoy", "Nilüfer Türksoy", "Bahire Efe Özad", "Ülfet Kutoğlu Kuruç", "Aysu Arsoy", "Engin Aluç", "Can Bekcan"]
 
 # Source Details (Journal, Book, Conference, Thesis)
 journal: ""
