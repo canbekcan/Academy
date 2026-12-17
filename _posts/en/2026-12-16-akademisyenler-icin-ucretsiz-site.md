@@ -8,7 +8,7 @@ author: "canbekcan"
 categories: ["Open Source"]
 tags: [Academia, Open Science, Artificial Intelligence, ORCID, Academic Research, Digital Identity, Open Source, Academic Life]
 excerpt: "Today, when a student or fellow researcher asks an AI tool about your area of expertise, does it cite your own personal page, or third-party platforms summarizing your work?"
-featured_image: "https://repository-images.githubusercontent.com/1484178679/fff6ca9e-d448-4dd0-bb03-dee7952cfe3f"
+featured_image: "/assets/images/featured-image/2026-12-16-akademisyenler-icin-ucretsiz-site.jpg"
 ---
 
 As academics, we produce knowledge—yet we often hand over the digital ownership of that knowledge to social media platforms.
@@ -36,8 +36,11 @@ What does Academy provide?
 Do not let your scholarship get lost in social media feeds—let your own digital space serve as a direct primary source for both colleagues and AI systems.
 
 You can access the step-by-step setup guide and source code here:
+
 GitHub Repository & Setup Guide: [https://github.com/BanaBirSebepVer/Academy](https://github.com/BanaBirSebepVer/Academy)
+
 Live Demo Site: [https://github.com/BanaBirSebepVer/Academy](https://github.com/BanaBirSebepVer/Academy)
+
 Tutorial: [https://github.com/BanaBirSebepVer/academy-core/blob/main/TUTORIAL.tr.md](https://github.com/BanaBirSebepVer/academy-core/blob/main/TUTORIAL.tr.md)
 
 If you set up your own website using this template, I would love for you to share your link in the comments—so we can discover each other's work and offer real examples to colleagues who are just getting started.

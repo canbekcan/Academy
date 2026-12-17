@@ -2,7 +2,7 @@
 title: "Mentoring | EMU Faculty of Communication and Media Studies"
 role: "Mentor"
 institution: "Eastern Mediterranean University - Faculty of Communication and Media Studies"
-link: "https://fcms.emu.edu.tr"
+link: ""
 start_year: "2014"
 end_year: "Present"
 order: 3

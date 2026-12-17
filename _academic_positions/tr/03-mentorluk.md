@@ -2,7 +2,7 @@
 title: "Mentorluk | DAÜ İletişim ve Medya Çalışmaları Fakültesi"
 role: "Mentör"
 institution: "Doğu Akdeniz Üniversitesi - İletişim Fakültesi"
-link: "https://ojs.emu.edu.tr/index.php/woman2000"
+link: ""
 start_year: "2014"
 end_year: "Devam"
 order: 3

@@ -8,7 +8,7 @@ author: "canbekcan"
 categories: ["Açık Kaynak"]
 tags: [Akademi, Açık Bilim, Yapay Zeka, ORCID, Akademik Çalışma, Dijital Kimlik, Açık Kaynak, Akademik Hayat]
 excerpt: "Bugün bir öğrenci ya da araştırmacı uzmanlık alanınızı bir yapay zekâ aracına sorduğunda, kaynak olarak sizin kendi sayfanız mı gösteriliyor yoksa çalışmalarınızı özetleyen üçüncü taraf siteler mi?"
-featured_image: "https://repository-images.githubusercontent.com/1484178679/fff6ca9e-d448-4dd0-bb03-dee7952cfe3f"
+featured_image: "/assets/images/featured-image/2026-12-16-akademisyenler-icin-ucretsiz-site.jpg"
 ---
 
 Akademisyenler olarak bilgi üretiyoruz ama bu bilginin dijital sahipliğini kendi ellerimizle sosyal medya platformlarına bırakıyoruz.
@@ -36,8 +36,11 @@ Academy neler sağlıyor?
 Bilginiz sosyal medya akışlarında kaybolmasın; kendi dijital alanınızdan hem meslektaşlarınıza hem de yapay zekâ sistemlerine doğrudan kaynaklık etsin.
 
 Kurulum adımlarına ve kaynak kodlara buradan ulaşabilirsiniz:
+
 GitHub Deposu ve Kurulum Rehberi: [https://github.com/BanaBirSebepVer/Academy](https://github.com/BanaBirSebepVer/Academy)
+
 Canlı Örnek Site: [https://github.com/BanaBirSebepVer/Academy](https://github.com/BanaBirSebepVer/Academy)
+
 Türkçe Kurulum Eğitimi: [https://github.com/BanaBirSebepVer/academy-core/blob/main/TUTORIAL.tr.md](https://github.com/BanaBirSebepVer/academy-core/blob/main/TUTORIAL.tr.md)
 
 Şablonu kullanarak kendi web sitesini oluşturan meslektaşlarımızın bağlantılarını yorumlarda paylaşmalarını çok isterim; hem birbirimizin çalışmalarından haberdar olalım hem de yeni kuracak hocalarımıza gerçek örnekler sunalım.

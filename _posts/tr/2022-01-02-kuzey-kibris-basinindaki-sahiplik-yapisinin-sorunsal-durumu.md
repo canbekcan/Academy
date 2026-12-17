@@ -17,4 +17,4 @@ featured_image: "/assets/images/featured-image/2022-01-02-kuzey-kibris-basininda
 
 **Anahtar Kelimeler:** KKTC, medya sahiplik yapısı, veri kazımacılığı
 
-![Kıbrıs Medyası Sahiplik Yapısı](https://canbekcan.com/wp-content/uploads/2018/05/Kibris-Medyasi-Sahiplik-Yapisi-scaled.png)
+![Kıbrıs Medyası Sahiplik Yapısı](/assets/images/featured-image/2022-01-02-kuzey-kibris-basinindaki-sahiplik-yapisinin-sorunsal-durumu.png)
