@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="1239" viewBox="0 0 816 1239">
+  <desc>Crée par Victor GASIA 2012 à partir d'un travail original de Wikimedia</desc>
+  <defs>
+    <linearGradient x1="122.215" y1="-1671.507" x2="292.344" y2="-1671.507" id="a" gradientUnits="userSpaceOnUse" gradientTransform="scale(2.3629 .4232)">
+      <stop offset="0" stop-color="#8000ff" />
+      <stop offset=".1" stop-color="#00f" />
+      <stop offset=".2" stop-color="#0080ff" />
+      <stop offset=".3" stop-color="#0ff" />
+      <stop offset=".4" stop-color="#00ff80" />
+      <stop offset=".5" stop-color="#0f0" />
+      <stop offset=".6" stop-color="#80ff00" />
+      <stop offset=".7" stop-color="#ff0" />
+      <stop offset=".8" stop-color="#ff8000" />
+      <stop offset=".9" stop-color="red" />
+      <stop offset="1" stop-color="maroon" />
+    </linearGradient>
+  </defs>
+  <path color="#000" fill="#fff" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset="9" d="M129.15 762.225h72.645v387.985H129.15z" />
+  <path transform="rotate(90)" color="#000" fill="url(#a)" stroke="#000" stroke-width="2" d="M289.778-705.428h400v70h-400z" />
+  <path color="#000" fill="#b3b3b3" d="M135.553 775.14h17v78h-17zm0 162.665h17v80.718h-17zm0 109.625h17v53.273h-17zm39.874-27.907h17v26.906h-17z" />
+  <path d="M490.096 1239.76V169.01M346.263 1240.902V170.15m145.833 1007.97H509.6m-17.504-71.972H509.6m-17.504-71.97H509.6m-17.504-71.97H509.6m-17.504-71.972H509.6m-17.504-71.97H509.6m-17.504-71.97H509.6m-17.504-71.97H509.6m-17.504-71.972H509.6m-17.504-71.97H509.6m-17.504-71.97H509.6m-17.504-71.972H509.6M492.096 170.53H509.6m-17.504 71.97H509.6m-17.504 71.972H509.6m198.794-24.645h17.503m-17.503 133.31h17.503m-17.503 133.31h17.503m-17.503 133.308h17.503m-615.75 73.61h17.502m-17.505 270.16h17.503m-8.372 14.84h8.37m-8.37 16.362h8.37m-8.37 13.318h8.37m-8.37 17.885h8.37m-8.37 21.307h8.37m-8.37 27.397h8.37m-8.37-188.734h8.37m-8.37-47.943h8.37m-8.37-34.247h8.37m-8.37-27.015h8.37m-8.37-20.547h8.37m-8.37-19.406h8.37m-8.37-15.222h8.37m-8.37-14.458h8.37" stroke="#000" stroke-width="2" />
+  <path d="M201.795 762.225l144.468 161.93" stroke="#000" stroke-width="2" stroke-linecap="round" />
+  <path d="M201.474 1150.532l48.776-39.823 48.32-39.45" stroke="#000" stroke-width="1.357" stroke-linecap="round" />
+  <path d="M346.263 1034.833h143.833m-143.833-110.68h143.833M346.263 518.225h143.833m-143.833-20.28h143.833" stroke="#000" stroke-width="2" stroke-dasharray="2 4" />
+  <path d="M490.208 497.945L635.386 289.78M490.208 518.225l145.22 171.553" stroke="#000" stroke-width="2" stroke-linecap="round" />
+  <path d="M326.76 1140.068h17.503m-17.503-71.97h17.503m-17.503-71.97h17.503m-17.503-71.972h17.503m-17.503-71.97h17.503m-17.503-71.97h17.503m-17.503-71.972h17.503m-17.503-71.97h17.503m-17.503-71.97h17.503m-17.503-71.97h17.503M326.76 420.36h17.503m-17.503-71.97h17.503M326.76 204.45h17.503m-17.503 71.97h17.503" stroke="#000" stroke-width="2" />
+  <text x="730.766" y="297.107" font-size="20" fill="#000" font-family="sans-serif">400 nm</text>
+  <text x="730.199" y="430.417" font-size="20" fill="#000" font-family="sans-serif">500 nm</text>
+  <text x="730.346" y="563.726" font-size="20" fill="#000" font-family="sans-serif">600 nm</text>
+  <text x="730.102" y="697.036" font-size="20" fill="#000" font-family="sans-serif">700 nm</text>
+  <text x="515.717" y="1185.399" font-size="20" fill="#000" font-family="sans-serif">1000 m</text>
+  <text x="515.717" y="1113.428" font-size="20" fill="#000" font-family="sans-serif">100 m</text>
+  <text x="515.717" y="1041.458" font-size="20" fill="#000" font-family="sans-serif">10 m</text>
+  <text x="515.717" y="969.497" font-size="20" fill="#000" font-family="sans-serif">1 m</text>
+  <text x="515.717" y="897.517" font-size="20" fill="#000" font-family="sans-serif">10 cm</text>
+  <text x="515.717" y="825.414" font-size="20" fill="#000" font-family="sans-serif">1 cm</text>
+  <text x="515.717" y="763.087" font-size="20" fill="#000" font-family="sans-serif">1 mm</text>
+  <text x="515.717" y="744.347" font-size="20" fill="#000" font-family="sans-serif">1000 µm</text>
+  <text x="515.717" y="679.667" font-size="20" fill="#000" font-family="sans-serif">100 µm</text>
+  <text x="515.717" y="607.696" font-size="20" fill="#000" font-family="sans-serif">10 µm</text>
+  <text x="515.717" y="543.157" font-size="20" fill="#000" font-family="sans-serif">1 µm</text>
+  <text x="515.717" y="524.417" font-size="20" fill="#000" font-family="sans-serif">1000 nm</text>
+  <text x="515.717" y="465.693" font-size="20" fill="#000" font-family="sans-serif">100 nm</text>
+  <text x="515.717" y="393.723" font-size="20" fill="#000" font-family="sans-serif">10 nm</text>
+  <text x="516.596" y="179.671" font-size="20" fill="#000" font-family="sans-serif">0.1 Å</text>
+  <text x="516.596" y="259.064" font-size="20" fill="#000" font-family="sans-serif">0.1 nm</text>
+  <text x="515.717" y="240.06" font-size="20" fill="#000" font-family="sans-serif">1 Å</text>
+  <text x="515.717" y="321.762" font-size="20" fill="#000" font-family="sans-serif">1 nm</text>
+  <text x="-150.578" y="543.767" transform="rotate(-90)" font-size="20" fill="#000" font-family="sans-serif">Wavelength</text>
+  <text x="288.697" y="349.108" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.51" y="343.013" font-size="12" fill="#333" font-family="sans-serif">17</text>
+  <text x="288.428" y="421.079" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.24" y="415.141" font-size="12" fill="#333" font-family="sans-serif">16</text>
+  <text x="288.721" y="493.049" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.533" y="486.954" font-size="12" fill="#333" font-family="sans-serif">15</text>
+  <text x="288.346" y="565.02" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.158" y="558.924" font-size="12" fill="#333" font-family="sans-serif">14</text>
+  <text x="286.154" y="637.318" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.445" y="630.726" font-size="12" fill="#333" font-family="sans-serif">13</text>
+  <text x="288.873" y="708.961" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.686" y="703.024" font-size="12" fill="#333" font-family="sans-serif">12</text>
+  <text x="288.779" y="780.932" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.592" y="774.836" font-size="12" fill="#333" font-family="sans-serif">11</text>
+  <text x="288.469" y="852.902" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.281" y="846.965" font-size="12" fill="#333" font-family="sans-serif">10</text>
+  <text x="295.594" y="924.873" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="318.969" y="918.935" font-size="12" fill="#333" font-family="sans-serif">9</text>
+  <text x="295.629" y="996.843" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="318.945" y="990.906" font-size="12" fill="#333" font-family="sans-serif">8</text>
+  <text x="295.588" y="1140.784" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="318.881" y="1134.847" font-size="12" fill="#333" font-family="sans-serif">6</text>
+  <text x="-169.055" y="318.235" transform="rotate(-90)" font-size="20" fill="#000" font-family="sans-serif">Frequency (Hz)</text>
+  <text x="288.492" y="277.138" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.305" y="271.2" font-size="12" fill="#333" font-family="sans-serif">18</text>
+  <text x="288.516" y="205.167" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="311.328" y="199.23" font-size="12" fill="#333" font-family="sans-serif">19</text>
+  <text x="156.246" y="820.573" font-size="20" fill="#000" font-family="sans-serif">UHF</text>
+  <text x="157.669" y="976.014" font-size="20" fill="#000" font-family="sans-serif">VHF</text>
+  <text x="156.334" y="993.181" font-size="20" fill="#000" font-family="sans-serif">7-13</text>
+  <text x="145.678" y="1039.537" font-size="20" fill="#000" font-family="sans-serif">FM</text>
+  <text x="157.669" y="1072.352" font-size="20" fill="#000" font-family="sans-serif">VHF</text>
+  <text x="156.492" y="1088.647" font-size="20" fill="#000" font-family="sans-serif">2-6</text>
+  <text x="8.971" y="770.644" font-size="20" fill="#000" font-family="sans-serif">1000 MHz</text>
+  <text x="21.705" y="853.976" font-size="20" fill="#000" font-family="sans-serif">500 MHz</text>
+  <text x="21.705" y="1040.805" font-size="20" fill="#000" font-family="sans-serif">100 MHz</text>
+  <text x="34.44" y="1124.517" font-size="20" fill="#000" font-family="sans-serif">50 MHz</text>
+  <text x="351.124" y="175.873" font-size="20" fill="#000" font-family="sans-serif">Gamma-rays</text>
+  <text x="351.651" y="306.974" font-size="20" fill="#000" font-family="sans-serif">X-rays</text>
+  <text x="350.509" y="440.428" fill="#000" font-size="20" font-family="sans-serif">Ultraviolet</text>
+  <text x="352.091" y="515.541" font-size="20" fill="#000" font-family="sans-serif">Visible</text>
+  <text x="416.111" y="538.097" font-size="17.5" fill="#b3b3b3" font-family="sans-serif">Near IR</text>
+  <text x="350.284" y="608.591" font-size="20" fill="#000" font-family="sans-serif">Infra-red</text>
+  <text x="371.178" y="679.892" fill="#000" font-size="20" font-family="sans-serif">Thermal IR</text>
+  <text x="431.932" y="735.05" font-size="17.5" fill="#b3b3b3" font-family="sans-serif">Far IR</text>
+  <text x="362.284" y="828.414" fill="#000" font-size="20" font-family="sans-serif">Microwaves</text>
+  <text x="429.101" y="866.62" font-size="17.5" fill="#b3b3b3" font-family="sans-serif">Radar</text>
+  <text x="350.284" y="1001.42" font-size="20" fill="#000" font-family="sans-serif">Radio, TV</text>
+  <text x="456.058" y="1144.829" font-size="17.5" fill="#b3b3b3" font-family="sans-serif">AM</text>
+  <text x="350.284" y="1216.13" font-size="20" fill="#000" font-family="sans-serif">Long-waves</text>
+  <text x="296.004" y="1068.814" font-size="20" fill="#000" font-family="sans-serif">10</text>
+  <text x="319.15" y="1062.718" font-size="12" fill="#333" font-family="sans-serif">7</text>
+  <path d="M322.38 1051.425l13.025-9.344 12.9-9.253" stroke="#000" stroke-width="1.357" stroke-linecap="round" />
+</svg>

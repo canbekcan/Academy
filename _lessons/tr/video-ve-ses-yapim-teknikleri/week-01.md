@@ -38,37 +38,37 @@ sitemap: false
 
 ## Işık Dalgaları
 
-![Işık Dalgaları Spektrumu](./images/isik-dalgalari.svg)
+![Işık Dalgaları Spektrumu](/assets/images/lessons/video-ve-ses-yapim-teknikleri/isik-dalgalari.svg)
 
 ---
 
 ## Ses Ekipmanları
 
-![Ses Ekipmanı 1](https://www.ubuy.co.it/productimg/?image=aHR0cHM6Ly9tLm1lZGlhLWFtYXpvbi5jb20vaW1hZ2VzL0kvODFTQmRXTnUtblMuX0FDX1NMMTUwMF8uanBn.jpg)
+![Ses Mikseri|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/sound-mixer-01.jpeg)
 
-![SSL SL9000J Ses Mikseri](https://upload.wikimedia.org/wikipedia/commons/e/e4/SSL_SL9000J_%2872ch%29_%40_The_Cutting_Room_Recording_Studios%2C_NYC.jpg)
+![SSL SL9000J Ses Mikseri|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/sound-mixer-02.jpg)
 
-![Small Sound Mixer](https://canbekcan.com/wp-content/uploads/2022/03/small-sound-mixer.jpg)
+![Small Sound Mixer|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/sound-mixer-03.jpg)
 
-![Microphones](https://canbekcan.com/wp-content/uploads/2022/03/Microphones.jpg)
+![Microphones|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/microphones.jpg)
 
-![Microphone Patterns](https://canbekcan.com/wp-content/uploads/2022/03/Microphone-Patterns.png)
+![Microphone Patterns|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/microphone-patterns.png)
 
 ---
 
 ## Haber Kameramanlığı
 
-![Cevat Kelle 1](https://canbekcan.com/wp-content/uploads/2022/03/Cevat-Kelle-1.jpg)
+![Cevat Kelle 1|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/Cevat-Kelle-1.jpg)
 
-![Cevat Kelle 2](https://canbekcan.com/wp-content/uploads/2022/03/Cevat-Kelle-2.jpg)
+![Cevat Kelle 2|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/Cevat-Kelle-2.jpg)
 
-![Cameraman 1](https://canbekcan.com/wp-content/uploads/2022/03/Cameraman-1.webp)
+![Cameraman 1|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/Cameraman-1.webp)
 
-![Cameraman 2](https://canbekcan.com/wp-content/uploads/2022/03/Cameraman-2-scaled-1.jpg)
+![Cameraman 2|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/Cameraman-2-scaled-1.jpg)
 
-![Cameraman 3](https://canbekcan.com/wp-content/uploads/2022/03/Cameraman-3.jpg)
+![Cameraman 3|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/Cameraman-3.jpg)
 
-![Cameraman 4](https://canbekcan.com/wp-content/uploads/2022/03/Cameraman-4.jpg)
+![Cameraman 4|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/Cameraman-4.jpg)
 
 ### İlgili Videolar
 
@@ -80,6 +80,6 @@ sitemap: false
 
 ## Stüdyo
 
-![Stüdyo 1|600](https://canbekcan.com/wp-content/uploads/2022/03/Studyo.jpeg)
+![Stüdyo 1|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/Studyo.jpeg)
 
-![Stüdyo 2|600](https://canbekcan.com/wp-content/uploads/2022/03/Studyo-2.jpeg)
+![Stüdyo 2|600](/assets/images/lessons/video-ve-ses-yapim-teknikleri/Studyo-2.jpeg)
