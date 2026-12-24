@@ -48,13 +48,13 @@ hero:
       class: "btn-default"
       icon: "fa fa-bullhorn"
   images:
-    - url: "https://canbekcan.com/wp-content/uploads/2016/05/padi-logo-300x98.png"
+    - url: "/assets/images/page-image/padi-logo.png"
       alt: "PADI"
       class: "folder-hero-img-logo"
-    - url: "https://canbekcan.com/wp-content/uploads/2024/06/IDC-Staff-Instructor-1-150x150.png"
+    - url: "/assets/images/page-image/IDC-Staff-Instructor.png"
       alt: "IDC Staff Instructor"
       class: "folder-hero-img-badge"
-    - url: "https://canbekcan.com/wp-content/uploads/2024/06/EFR-Instructor-150x150.png"
+    - url: "/assets/images/page-image/EFR-Instructor.png"
       alt: "EFR Instructor"
       class: "folder-hero-img-badge"
 ---
